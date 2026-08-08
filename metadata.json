@@ -1,0 +1,6 @@
+{
+  "name": "Marketing Manager",
+  "description": "Small business marketing platform to manage campaigns, generate promotional content, track leads, and view performance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
